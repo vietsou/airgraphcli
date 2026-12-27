@@ -38,6 +38,8 @@ class C:
     @classmethod
     def bold(cls, s):   return cls._w("1", s)
     @classmethod
+    def title(cls, s):  return cls._w("1;38;5;141", s)  # bold light purple
+    @classmethod
     def ap(cls, s):     return cls._w("1;36", s)   # bold cyan
     @classmethod
     def client(cls, s): return cls._w("32", s)     # green
@@ -104,7 +106,7 @@ def parse_csv(path):
 
 
 def print_capr(aps, stations):
-    print(C.bold("=== CAPR - Client-AP Relationship ==="))
+    print(C.title("=== CAPR - Client-AP Relationship ==="))
     # clients grouped by associated BSSID
     assoc = {}
     for st in stations:
@@ -133,7 +135,7 @@ def print_capr(aps, stations):
 
 
 def print_cpg(aps, stations):
-    print(C.bold("\n=== CPG - Client Probe Graph ==="))
+    print(C.title("\n=== CPG - Client Probe Graph ==="))
     essids = {a["essid"] for a in aps.values()}
     any_probe = False
     for st in stations:
