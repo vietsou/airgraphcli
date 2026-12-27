@@ -1,0 +1,11 @@
+
+BSSID, First time seen, Last time seen, channel, Speed, Privacy, Cipher, Authentication, Power, # beacons, # IV, LAN IP, ID-length, ESSID, Key
+00:11:22:33:44:01, 2026-01-01 10:00:00, 2026-01-01 10:05:00,  1, 195, WPA2, CCMP, PSK, -42,   120,   40,   0.  0.  0.  0,   8, HomeNet,
+00:11:22:33:44:02, 2026-01-01 10:00:10, 2026-01-01 10:05:10,  6,  65, WPA2, CCMP, PSK, -55,   110,   25,   0.  0.  0.  0,  11, Office-5G,
+00:11:22:33:44:03, 2026-01-01 10:01:00, 2026-01-01 10:01:30, 11,  -1, WPA3, CCMP, SAE, -70,     3,    0,   0.  0.  0.  0,   0, ,
+
+Station MAC, First time seen, Last time seen, Power, # packets, BSSID, Probed ESSIDs
+AA:BB:CC:00:00:11, 2026-01-01 10:00:05, 2026-01-01 10:05:00, -44,      300, 00:11:22:33:44:01,
+AA:BB:CC:00:00:12, 2026-01-01 10:00:20, 2026-01-01 10:04:50, -58,      150, 00:11:22:33:44:02,
+AA:BB:CC:00:00:13, 2026-01-01 10:02:00, 2026-01-01 10:02:30, -30,       40, (not associated) ,CoffeeShop,HomeNet,Airport_Free
+AA:BB:CC:00:00:14, 2026-01-01 10:03:00, 2026-01-01 10:03:10, -66,        5, (not associated) ,
